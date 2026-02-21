@@ -1,10 +1,10 @@
-# 🏠 House Price Prediction — Classic ML
+#  House Price Prediction — Classic ML
 
 A complete machine learning project for predicting house prices using 9 classic ML algorithms.
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 ```
 house_price_prediction/
 ├── data/
@@ -22,14 +22,14 @@ house_price_prediction/
 
 ---
 
-## ⚙️ Setup
+## Setup
 ```bash
 pip install -r requirements.txt
 ```
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 ### 1. Exploratory Data Analysis
 ```bash
@@ -51,7 +51,7 @@ python predict.py
 
 ---
 
-## 📊 Dataset Features
+## Dataset Features
 
 | Feature        | Description                          |
 |----------------|--------------------------------------|
@@ -77,7 +77,7 @@ python predict.py
 
 ---
 
-## 🤖 Models Evaluated
+## Models Evaluated
 
 | Model               | Type             |
 |---------------------|------------------|
@@ -93,14 +93,14 @@ python predict.py
 
 ---
 
-## 📈 Metrics Used
+## Metrics Used
 - **MAE** — Mean Absolute Error
 - **RMSE** — Root Mean Squared Error
 - **R²** — Coefficient of Determination
 
 ---
 
-## 📉 Outputs
+## Outputs
 After running `train.py` you will find:
 - `models/best_model.pkl` — Best performing model
 - `models/scaler.pkl` — Fitted StandardScaler
